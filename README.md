@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- CUSTOMIZE: Replace banner if desired -->
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,100:1a1f29&amp;height=180&amp;section=header&amp;text=OBAMA%20MULONDO%20VICTOR&amp;fontSize=42&amp;fontColor=00ff9c&amp;fontAlignY=40&amp;animation=fadeIn&amp;desc=Software%20Developer%20%7C%20Web%20%26%20Automation%20%7C%20Frontend%20Engineer&amp;descAlignY=62&amp;descSize=16&amp;descColor=8b949e" width="100%" alt="Obama Mulondo Victor banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,100:1a1f29&amp;height=180&amp;section=header&amp;text=OBAMA%20MULONDO%20VICTOR&amp;fontSize=42&amp;fontColor=00ff9c&amp;fontAlignY=40&amp;animation=fadeIn&amp;desc=Software%20Developer%20%7C%20Web%20and%20Automation%20%7C%20Frontend%20Engineer&amp;descAlignY=62&amp;descSize=16&amp;descColor=8b949e" width="100%" alt="Obama Mulondo Victor banner" />
 
 <br/>
 
