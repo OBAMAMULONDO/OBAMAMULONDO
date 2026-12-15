@@ -139,7 +139,7 @@ Turning ideas into clean, efficient web experiences — one commit at a time.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=OBAMAMULONDO&amp;theme=react-dark&amp;hide_border=true&amp;bg_color=0d1117&amp;color=00ff9c&amp;line=00ff9c&amp;point=ffffff" alt="Contribution activity graph" width="100%"/>
+<img src="https://ghchart.rshah.org/00ff9c/OBAMAMULONDO" alt="Contribution activity graph" width="100%"/>
 
 </div>
 
@@ -165,7 +165,7 @@ Turning ideas into clean, efficient web experiences — one commit at a time.
 <br/>
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=OBAMAMULONDO&amp;theme=darkhub&amp;no-frame=true&amp;margin-w=8&amp;column=6" alt="GitHub trophies"/>
+<img src="https://github-trophies.vercel.app/?username=OBAMAMULONDO&amp;theme=darkhub&amp;no-frame=true&amp;margin-w=8&amp;column=6" alt="GitHub trophies"/>
 
 </div>
 </details>
